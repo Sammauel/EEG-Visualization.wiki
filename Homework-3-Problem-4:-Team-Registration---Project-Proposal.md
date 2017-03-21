@@ -17,10 +17,20 @@ The following data that this project will cover will be provided from [OpenScien
 
 ###  Data Processing
 
+The data processing will be from 20 subjects that had two napping sessions recorded with different conditions placed for results.  This will have to be processed using Python's [MNE Library](http://martinos.org/mne/stable/index.html) for the purpose of this data set.  In conclusion,  we are looking at potentially 40 sessions of raw data and have been provided an inspection and cleaning python file with instructions to help process the data.
+
 ### Visualization
+
+The plan to display our data will be discussed further into the semester but the general plan is to display the sleeping patterns of each test subject and compare the results of the two sessions which each subject has taken and display the whole data set to see if we can find any significance of what wave length node is active during the EEG recording.
 
 ### Must-Have Features
 
+Further discussion required.
+
 ### Optional Features
 
+Further discussion required.
+
 ### Project Schedule
+
+March 24, 2017 - Proposal due
