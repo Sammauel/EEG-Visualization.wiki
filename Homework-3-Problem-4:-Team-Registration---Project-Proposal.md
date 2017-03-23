@@ -25,7 +25,7 @@ The plan to display our data will be discussed further into the semester but the
 
 ### Must-Have Features
 
-Further discussion required.
+Measure the 
 
 ### Optional Features
 
