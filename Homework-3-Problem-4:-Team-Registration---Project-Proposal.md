@@ -23,14 +23,22 @@ The data processing will be from 20 subjects that had two napping sessions recor
 
 The plan to display our data will be discussed further into the semester but the general plan is to display the sleeping patterns of each test subject and compare the results of the two sessions which each subject has taken and display the whole data set to see if we can find any significance of what wave length node is active during the EEG recording.
 
+Graphs/Charts
+- Scatter Plot
+- Line Graph
+
 ### Must-Have Features
 
-Measure the 
+Apply different measuring of distance.  We will have to explore Phase, Pearson-r, and cos-similarity. 
 
 ### Optional Features
 
-Further discussion required.
+We will refer to the EEG Project description that was uploaded in the blackboard on 3/23/17.
 
 ### Project Schedule
 
 March 24, 2017 - Proposal due
+
+March 26 - April 1 - Look at the data and start the processing part of the data.
+
+April 2 - April 8 - Continue with the project and consult the domain expert on the project for further information.
