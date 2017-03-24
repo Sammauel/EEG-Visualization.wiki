@@ -1,3 +1,4 @@
+#### Samuel Quintana
 This will serve as a submission to the homework assignment as I completely forgot how we are submitting this assignment.
 
 [Research Paper](http://www.cs.ubc.ca/labs/imager/tr/2008/pitfalls/pitfalls.pdf)
