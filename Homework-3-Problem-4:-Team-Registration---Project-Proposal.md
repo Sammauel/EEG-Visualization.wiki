@@ -31,9 +31,13 @@ Graphs/Charts
 
 Apply different measuring of distance.  We will have to explore Phase, Pearson-r, and cos-similarity. 
 
+Build a dashboard to the differences and relationships between EEG results of different subjects.
+
 ### Optional Features
 
 We will refer to the EEG Project description that was uploaded in the blackboard on 3/23/17.
+
+Let user choose which subjects to zoom or focus on to see and compare their data more closely.
 
 ### Project Schedule
 
