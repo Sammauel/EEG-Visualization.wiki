@@ -10,7 +10,7 @@ The motivation of this project is based on curiosity of how the brain responds t
 
 ### Project Objectives
 
-The object of this project is to use raw EEG data provided to grasp an understanding of multiple test subjects and come up with meaningful conclusions based on the given environment used to record the data. 
+The object of this project is to use EEG data provided and represent a visualization of the subject's brain wave and patterns on being able to inspect for Spindles.
 
 ### Data
 
