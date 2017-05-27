@@ -54,8 +54,8 @@ April 16 - April 22 - Convert the data frames of the EEG into JSON to graph in D
 
 April 23 - April 29 -  Design an overview of the data with Graphs
 
-April 30 - May 6 - 
+April 30 - May 6 - Work on the backend to implement Spindle Detection and return the data as a JSON.
 
-May 7 - May 13 - Add a zoom and slider for the Channels in the D3js
+May 7 - May 13 - Contact the client for annotation for spindle detection and add a zoom and slider for the Channels in the D3js.
 
 May 14 - May 19 - Final Presentation
