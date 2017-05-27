@@ -36,9 +36,9 @@ display all possible spindle and their locations.  This dashboard must be able t
 
 ### Optional Features
 
--Select more than 6 EEG channels
--Allow the viewer to upload their own FIF file in order to process their personal EEG data for spindle detection.
--Provide a Violin Plot of the EEG Data Set.
+- Select more than 6 EEG channels
+- Allow the viewer to upload their own FIF file in order to process their personal EEG data for spindle detection.
+- Provide a Violin Plot of the EEG Data Set.
 
 ### Project Schedule
 
