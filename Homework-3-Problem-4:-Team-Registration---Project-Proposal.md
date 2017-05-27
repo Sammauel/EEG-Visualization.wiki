@@ -26,20 +26,19 @@ The data processing will be from 20 subjects that had two napping sessions recor
 The plan to display our data will be discussed further into the semester but the general plan is to display the sleeping patterns of each test subject and compare the results of the two sessions which each subject has taken and display the whole data set to see if we can find any significance of what wave length node is active during the EEG recording.
 
 Graphs/Charts
-- Scatter Plot
+- Bar Graph
 - Line Graph
 
 ### Must-Have Features
 
-Apply different measuring of distance.  We will have to explore Phase, Pearson-r, and cos-similarity. 
-
-Build a dashboard to the differences and relationships between EEG results of different subjects.
+Apply the Spindle Detection algorithm provided by the client in order to design a dashboard that will be able to 
+display all possible spindle and their locations.  This dashboard must be able to allow users to graph different channels and provide the information on the location of each channel's spindle.
 
 ### Optional Features
 
-We will refer to the EEG Project description that was uploaded in the blackboard on 3/23/17.
-
-Let user choose which subjects to zoom or focus on to see and compare their data more closely.
+-Select more than 6 EEG channels
+-Allow the viewer to upload their own FIF file in order to process their personal EEG data for spindle detection.
+-Provide a Violin Plot of the EEG Data Set.
 
 ### Project Schedule
 
