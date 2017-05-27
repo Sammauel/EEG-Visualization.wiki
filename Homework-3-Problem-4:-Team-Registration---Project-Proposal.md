@@ -47,3 +47,15 @@ March 24, 2017 - Proposal due
 March 26 - April 1 - Look at the data and start the processing part of the data.
 
 April 2 - April 8 - Continue with the project and consult the domain expert on the project for further information.
+
+April 9 - April 15 - Spring Break : Work on Resampling the data in order to adjust the size of the CSV/JSON for D3js
+
+April 16 - April 22 - Convert the data frames of the EEG into JSON to graph in D3js 
+
+April 23 - April 29 -  Design an overview of the data with Graphs
+
+April 30 - May 6 - 
+
+May 7 - May 13 - Add a zoom and slider for the Channels in the D3js
+
+May 14 - May 19 - Final Presentation
