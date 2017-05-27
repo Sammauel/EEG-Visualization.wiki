@@ -16,6 +16,7 @@ The object of this project is to use EEG data provided and represent a visualiza
 
 The following data that this project will cover will be provided from [OpenScience Framework Nap EEG data.](https://osf.io/chav7/)
 
+An additional data set is the text files of the annotation of the subjects that was provided in order to apply Spindle Detection algorithm
 
 ###  Data Processing
 
